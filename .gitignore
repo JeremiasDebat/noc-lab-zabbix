@@ -17,3 +17,17 @@
 !/pruebas/verificar.py
 !/docs/informe.pdf
 !/docs/cronologia.png
+!/docs/capturas/
+!/docs/capturas/tablero-sano.jpg
+!/docs/capturas/incidentes-cerrados.jpg
+!/README.en.md
+!/config/
+!/config/noc-sede-net.service
+!/config/sede-http.service
+!/config/setup-lab.sh
+!/config/network.py
+!/config/README.md
+!/tickets/
+!/tickets/NOC-LAB-001.md
+!/tickets/NOC-LAB-002.md
+!/tickets/NOC-LAB-003.md

@@ -1,0 +1,18 @@
+[Unit]
+Description=NOC lab - branch HTTP endpoint
+Requires=noc-sede-net.service
+After=noc-sede-net.service
+RequiresMountsFor=/home/lab-user/noc-lab/sede-web
+
+[Service]
+Type=exec
+User=lab-user
+NetworkNamespacePath=/run/netns/sede
+ExecStart=/usr/bin/python3 -I -m http.server 8000 --bind 10.77.20.2 --directory /home/lab-user/noc-lab/sede-web
+ExecStartPost=/bin/bash /usr/local/lib/noc-lab/validate-lab.sh --http-only
+TimeoutStartSec=30
+NoNewPrivileges=yes
+Restart=no
+
+[Install]
+WantedBy=multi-user.target

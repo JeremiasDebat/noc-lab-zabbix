@@ -52,6 +52,6 @@ Descarté los arranques asistidos o con avisos de tiempo. El perfil que funcion�
 - Restauré el volcado lógico en un clúster PostgreSQL vacío y separado. Comprobé configuración e histórico. El panel no se conectó a ese clúster de prueba.
 - Creé la snapshot final con la principal apagada y verifiqué el árbol de ocho puntos. Probé el arranque posterior sin restaurar esa snapshot.
 
-La OVA y el volcado son anteriores al ajuste final de las alertas y comparten el disco físico. Para cubrir una pérdida del equipo haría falta una copia en otro medio. Los discos, respaldos y scripts de administración permanecen privados.
+La OVA y el volcado son anteriores al ajuste final de las alertas y comparten el disco físico. Para cubrir una pérdida del equipo haría falta una copia en otro medio. Los discos, los respaldos y los scripts de administración de Windows permanecen privados. La [configuración de la sucursal](../config/) incluye ambas unidades de systemd, el lanzador y el módulo de red de Linux.
 
 [Cómo se evalúan las alertas](alertas.md) · [Evidencias y límites](../evidencias/README.md) · [Volver al caso](../README.md)

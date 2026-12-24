@@ -11,7 +11,7 @@ Zabbix comprueba la [sucursal](arquitectura.md) cada 30 segundos. El escenario w
 | `PING` | `icmpping` | 1 si responde, 0 si falla |
 | `FALLO` | `web.test.fail` | 0 si el escenario fue exitoso, valor positivo si falló un paso |
 
-Las siguientes expresiones son **pseudocódigo con alias**. Los símbolos `#2` y `#3` indican cantidades de muestras. El sufijo `:now-10s` toma como referencia el instante de evaluación menos diez segundos.
+El primer bloque resume las condiciones con los alias de la tabla. Debajo figuran las [expresiones instaladas en Zabbix 7.0](#expresiones-de-zabbix-70). Los símbolos `#2` y `#3` indican cantidades de muestras. El sufijo `:now-10s` toma como referencia el instante de evaluación menos diez segundos.
 
 ```text
 problema_red  = count(PING, #3, "eq", 0) = 3
@@ -21,6 +21,36 @@ problema_http = count(FALLO, #2:now-10s, "gt", 0) = 2
 
 recuperacion_http = last(FALLO, #1:now-10s) = 0
 ```
+
+### Expresiones de Zabbix 7.0
+
+`BRANCH-01` es el nombre técnico del host que aparece en el panel como `Branch Office 01`.
+
+**Network Down · High**
+
+Problema (`Expression`)
+
+```text
+count(/BRANCH-01/icmpping[10.77.20.2,4],#3,"eq",0)=3
+```
+
+Recuperación (`OK event generation = Expression`). El campo `recovery_expression` está vacío. Zabbix cierra el problema cuando la expresión anterior deja de cumplirse.
+
+**Web Service Down · Average**
+
+Problema (`Expression`)
+
+```text
+count(/BRANCH-01/web.test.fail[HTTP - Branch Web Service],#2:now-10s,"gt",0)=2 and count(/BRANCH-01/icmpping[10.77.20.2,4],#2:now-10s,"eq",1)=2
+```
+
+Recuperación (`OK event generation = Recovery expression`). La expresión de problema debe ser falsa y la siguiente expresión debe ser verdadera.
+
+```text
+last(/BRANCH-01/web.test.fail[HTTP - Branch Web Service],#1:now-10s)=0
+```
+
+### Interpretación de las reglas
 
 - **Red.** Tres resultados ICMP negativos consecutivos abren el problema. Un resultado positivo rompe esa condición y permite el cierre normal.
 - **HTTP.** La apertura exige dos fallos web consecutivos y dos pings positivos. Para cerrar, la condición de problema debe dejar de cumplirse y la de recuperación debe cumplirse. Perder el ping por sí solo no acredita una recuperación web.

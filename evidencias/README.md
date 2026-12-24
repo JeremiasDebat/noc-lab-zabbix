@@ -1,6 +1,6 @@
 # Evidencias y metodología
 
-La serie final se ejecutó en una copia aislada tras ajustar la regla de Zabbix. Incluye tres caídas de HTTP y una del enlace. Los tres tickets de práctica de la etapa inicial se describen por separado en el informe.
+La serie final se ejecutó en una copia aislada tras ajustar la regla de Zabbix. Incluye tres caídas de HTTP y una del enlace. Los [tres tickets de práctica en inglés](../tickets/) documentan los ensayos anteriores a esta serie.
 
 ## Cuatro cortes y ocho eventos
 
@@ -45,7 +45,7 @@ La observación cubre esos ciclos con el anfitrión despierto y conectado a corr
 
 ## Comprobación local
 
-Python 3.10 o posterior, desde la raíz del repositorio y sin dependencias externas.
+Se requiere Python 3.10 o posterior, sin dependencias externas. Ejecutá ambos comandos desde la raíz del repositorio. En Linux y macOS, usá `python3` en lugar de `python`.
 
 ```sh
 python -B pruebas/verificar.py
