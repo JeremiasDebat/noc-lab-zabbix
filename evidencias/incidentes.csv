@@ -1,0 +1,9 @@
+caso,senal,estado,evento,cierre_ref,corte_s,restitucion_s,evento_s,cierre
+aislado,HTTP,PROBLEMA,A1,C1,0.000000,86.623954,85.929773,
+aislado,HTTP,OK,C1,,,,145.999603,automatico
+par-1,HTTP,PROBLEMA,A2,C2,218.186323,297.368913,295.771943,
+par-1,HTTP,OK,C2,,,,355.899021,automatico
+par-2,HTTP,PROBLEMA,A3,C3,328.224719,418.371129,416.138355,
+par-2,HTTP,OK,C3,,,,476.386867,automatico
+enlace,ICMP,PROBLEMA,A4,C4,545.832134,630.017078,625.080024,
+enlace,ICMP,OK,C4,,,,655.217692,automatico

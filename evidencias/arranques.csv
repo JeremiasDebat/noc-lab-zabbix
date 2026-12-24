@@ -1,0 +1,5 @@
+ciclo,systemd_s,control_servicios_s,ntp,http_panel,postgresql,validador_rc,avisos_reloj,bloqueos_rcu,unidades_fallidas,finalrd_previo_s,estado_al_cierre
+prueba-1,9.674,55.285,si,200,ok,0,0,0,0,1.005545,S5
+prueba-2,9.348,54.491,si,200,ok,0,0,0,0,0.804620,S5
+prueba-3,9.637,54.748,si,200,ok,0,0,0,0,0.734680,S5
+posterior,9.464,58.061,si,200,ok,0,0,0,0,0.871952,en_servicio

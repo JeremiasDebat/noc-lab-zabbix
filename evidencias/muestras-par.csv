@@ -1,0 +1,16 @@
+muestra_s,indicador,valor
+235.902007,icmp,1
+238.119466,paso_fallido,1
+264.713628,icmp,1
+266.278842,paso_fallido,1
+294.718002,icmp,1
+295.771943,paso_fallido,1
+324.834625,icmp,1
+325.850026,codigo_http,200
+325.850976,paso_fallido,0
+354.972465,icmp,1
+355.899021,paso_fallido,1
+385.108104,icmp,1
+386.079599,paso_fallido,1
+415.271052,icmp,1
+416.138355,paso_fallido,1

@@ -1,0 +1,19 @@
+# Solo el material público revisado forma parte de esta entrega.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/docs/
+!/docs/arquitectura.md
+!/docs/alertas.md
+!/docs/topologia.png
+!/evidencias/
+!/evidencias/README.md
+!/evidencias/arranques.csv
+!/evidencias/incidentes.csv
+!/evidencias/muestras-par.csv
+!/pruebas/
+!/pruebas/test_verificar.py
+!/pruebas/verificar.py
+!/docs/informe.pdf
+!/docs/cronologia.png
